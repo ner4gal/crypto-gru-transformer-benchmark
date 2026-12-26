@@ -1,0 +1,53 @@
+{
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.16.3",
+  "statsmodels": "0.15.0",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "config": {
+    "assets": [
+      "BTC-USD",
+      "ETH-USD"
+    ],
+    "macro": {
+      "spy": "SPY",
+      "qqq": "QQQ",
+      "vix": "^VIX",
+      "dxy": "DX-Y.NYB"
+    },
+    "download_start": "2019-01-01",
+    "first_target": "2020-01-01",
+    "download_end": "2026-01-01",
+    "train_end": "2022-12-31",
+    "val_end": "2024-02-02",
+    "seq_len": 60,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "lr_factor": 0.5,
+    "lr_patience": 10,
+    "es_patience": 20,
+    "grad_clip": 1.0,
+    "clip_return": 0.15,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "corr_filter": null,
+    "data_dir": "data",
+    "out_dir": "results",
+    "quick": false
+  },
+  "yfinance": "0.2.66"
+}

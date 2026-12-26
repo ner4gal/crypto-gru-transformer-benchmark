@@ -1,0 +1,1128 @@
+{
+ "BTC-USD_test_mean": {
+  "ARIMA(5,1,0)": {
+   "RMSE": 2035.52127,
+   "MAE": 1478.69531,
+   "MAPE": 1.79045,
+   "R2": 0.99048,
+   "DirAcc": 51.57593,
+   "Sharpe": -0.31274,
+   "MSE_std": 0.41227,
+   "MSE_std_zero": 0.41328,
+   "clipped": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 2039.62116,
+   "MAE": 1483.49678,
+   "MAPE": 1.7963,
+   "R2": 0.99044,
+   "DirAcc": 50.91691,
+   "Sharpe": 0.45233,
+   "MSE_std": 0.41422,
+   "MSE_std_zero": 0.41328,
+   "clipped": 0.0
+  },
+  "CNN-LSTM": {
+   "RMSE": 2039.24207,
+   "MAE": 1483.74636,
+   "MAPE": 1.79732,
+   "R2": 0.99045,
+   "DirAcc": 49.97135,
+   "Sharpe": 0.18599,
+   "MSE_std": 0.41422,
+   "MSE_std_zero": 0.41328,
+   "clipped": 0.0
+  },
+  "GRU": {
+   "RMSE": 2054.35334,
+   "MAE": 1497.67961,
+   "MAPE": 1.81183,
+   "R2": 0.9903,
+   "DirAcc": 50.11461,
+   "Sharpe": -0.33401,
+   "MSE_std": 0.42076,
+   "MSE_std_zero": 0.41328,
+   "clipped": 0.0
+  },
+  "LSTM": {
+   "RMSE": 2040.35111,
+   "MAE": 1484.72632,
+   "MAPE": 1.79788,
+   "R2": 0.99044,
+   "DirAcc": 51.48997,
+   "Sharpe": 0.53949,
+   "MSE_std": 0.41468,
+   "MSE_std_zero": 0.41328,
+   "clipped": 0.0
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 2072.9239,
+   "MAE": 1512.20415,
+   "MAPE": 1.82965,
+   "R2": 0.99013,
+   "DirAcc": 50.80229,
+   "Sharpe": 0.11849,
+   "MSE_std": 0.42492,
+   "MSE_std_zero": 0.41328,
+   "clipped": 0.0
+  },
+  "Random walk": {
+   "RMSE": 2034.6215,
+   "MAE": 1478.87329,
+   "MAPE": 1.79234,
+   "R2": 0.99049,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": 0.41328,
+   "MSE_std_zero": 0.41328,
+   "clipped": NaN
+  }
+ },
+ "BTC-USD_test_sd": {
+  "ARIMA(5,1,0)": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 2.65111,
+   "MAE": 3.31445,
+   "MAPE": 0.00324,
+   "R2": 2e-05,
+   "DirAcc": 1.43838,
+   "Sharpe": 0.50226,
+   "MSE_std": 0.00127
+  },
+  "CNN-LSTM": {
+   "RMSE": 6.16746,
+   "MAE": 5.09964,
+   "MAPE": 0.00521,
+   "R2": 6e-05,
+   "DirAcc": 1.36442,
+   "Sharpe": 0.60762,
+   "MSE_std": 0.00252
+  },
+  "GRU": {
+   "RMSE": 5.74786,
+   "MAE": 6.04102,
+   "MAPE": 0.0067,
+   "R2": 5e-05,
+   "DirAcc": 0.95785,
+   "Sharpe": 0.53969,
+   "MSE_std": 0.00328
+  },
+  "LSTM": {
+   "RMSE": 3.21855,
+   "MAE": 3.71966,
+   "MAPE": 0.00385,
+   "R2": 3e-05,
+   "DirAcc": 1.00593,
+   "Sharpe": 0.38876,
+   "MSE_std": 0.00118
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 16.73597,
+   "MAE": 17.23951,
+   "MAPE": 0.02088,
+   "R2": 0.00016,
+   "DirAcc": 0.74856,
+   "Sharpe": 0.45936,
+   "MSE_std": 0.00804
+  },
+  "Random walk": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  }
+ },
+ "BTC-USD_val_mean": {
+  "ARIMA(5,1,0)": {
+   "RMSE": 716.86178,
+   "MAE": 469.905,
+   "MAPE": 1.55238,
+   "R2": 0.98911,
+   "DirAcc": 51.50754,
+   "Sharpe": -0.22076,
+   "MSE_std": 0.35917,
+   "MSE_std_zero": 0.35797,
+   "clipped": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 719.17442,
+   "MAE": 473.31626,
+   "MAPE": 1.5653,
+   "R2": 0.98904,
+   "DirAcc": 49.39698,
+   "Sharpe": -0.26957,
+   "MSE_std": 0.36133,
+   "MSE_std_zero": 0.35797,
+   "clipped": 0.0
+  },
+  "CNN-LSTM": {
+   "RMSE": 717.62007,
+   "MAE": 471.47863,
+   "MAPE": 1.559,
+   "R2": 0.98909,
+   "DirAcc": 50.1005,
+   "Sharpe": 0.24227,
+   "MSE_std": 0.35977,
+   "MSE_std_zero": 0.35797,
+   "clipped": 0.0
+  },
+  "GRU": {
+   "RMSE": 721.76677,
+   "MAE": 475.91933,
+   "MAPE": 1.57585,
+   "R2": 0.98896,
+   "DirAcc": 51.15578,
+   "Sharpe": -0.75708,
+   "MSE_std": 0.36879,
+   "MSE_std_zero": 0.35797,
+   "clipped": 0.0
+  },
+  "LSTM": {
+   "RMSE": 718.19525,
+   "MAE": 471.95896,
+   "MAPE": 1.56095,
+   "R2": 0.98907,
+   "DirAcc": 50.30151,
+   "Sharpe": 0.00897,
+   "MSE_std": 0.36083,
+   "MSE_std_zero": 0.35797,
+   "clipped": 0.0
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 720.84531,
+   "MAE": 482.08093,
+   "MAPE": 1.59596,
+   "R2": 0.98899,
+   "DirAcc": 49.84925,
+   "Sharpe": 0.76104,
+   "MSE_std": 0.36385,
+   "MSE_std_zero": 0.35797,
+   "clipped": 0.0
+  },
+  "Random walk": {
+   "RMSE": 716.99812,
+   "MAE": 469.18836,
+   "MAPE": 1.54878,
+   "R2": 0.9891,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": 0.35797,
+   "MSE_std_zero": 0.35797,
+   "clipped": NaN
+  }
+ },
+ "BTC-USD_val_sd": {
+  "ARIMA(5,1,0)": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 1.39557,
+   "MAE": 0.9444,
+   "MAPE": 0.00313,
+   "R2": 4e-05,
+   "DirAcc": 1.17313,
+   "Sharpe": 0.50588,
+   "MSE_std": 0.00185
+  },
+  "CNN-LSTM": {
+   "RMSE": 1.64169,
+   "MAE": 2.12623,
+   "MAPE": 0.00741,
+   "R2": 5e-05,
+   "DirAcc": 1.91845,
+   "Sharpe": 1.00662,
+   "MSE_std": 0.00315
+  },
+  "GRU": {
+   "RMSE": 1.7253,
+   "MAE": 1.92557,
+   "MAPE": 0.00569,
+   "R2": 5e-05,
+   "DirAcc": 1.10381,
+   "Sharpe": 0.72286,
+   "MSE_std": 0.00441
+  },
+  "LSTM": {
+   "RMSE": 1.01197,
+   "MAE": 1.27485,
+   "MAPE": 0.00475,
+   "R2": 3e-05,
+   "DirAcc": 1.53246,
+   "Sharpe": 0.53234,
+   "MSE_std": 0.00203
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 7.46161,
+   "MAE": 8.79001,
+   "MAPE": 0.03237,
+   "R2": 0.00023,
+   "DirAcc": 1.1459,
+   "Sharpe": 0.43768,
+   "MSE_std": 0.01134
+  },
+  "Random walk": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  }
+ },
+ "BTC-USD_train_mse": {
+  "BiLSTM": {
+   "mean": 0.9882,
+   "std": 0.0012
+  },
+  "CNN-LSTM": {
+   "mean": 0.9889,
+   "std": 0.0081
+  },
+  "GRU": {
+   "mean": 0.9831,
+   "std": 0.0046
+  },
+  "LSTM": {
+   "mean": 0.988,
+   "std": 0.0051
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "mean": 0.9814,
+   "std": 0.0139
+  }
+ },
+ "BTC-USD_timing": {
+  "BiLSTM": {
+   "params": 153729.0,
+   "time_per_epoch_s": 0.1104,
+   "infer_ms_per_sample": 0.0139,
+   "epochs": 21.0,
+   "train_time_s": 2.3182
+  },
+  "CNN-LSTM": {
+   "params": 251905.0,
+   "time_per_epoch_s": 0.1226,
+   "infer_ms_per_sample": 0.017,
+   "epochs": 21.4,
+   "train_time_s": 2.6179
+  },
+  "GRU": {
+   "params": 164481.0,
+   "time_per_epoch_s": 0.0884,
+   "infer_ms_per_sample": 0.0155,
+   "epochs": 21.4,
+   "train_time_s": 1.8903
+  },
+  "LSTM": {
+   "params": 219265.0,
+   "time_per_epoch_s": 0.103,
+   "infer_ms_per_sample": 0.0217,
+   "epochs": 21.2,
+   "train_time_s": 2.1817
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "params": 209665.0,
+   "time_per_epoch_s": 0.2521,
+   "infer_ms_per_sample": 0.0234,
+   "epochs": 22.8,
+   "train_time_s": 5.7562
+  }
+ },
+ "BTC-USD_clipped_total": {
+  "BiLSTM": 0.0,
+  "CNN-LSTM": 0.0,
+  "GRU": 0.0,
+  "LSTM": 0.0,
+  "Proposed (GRU+Transformer, parallel)": 0.0
+ },
+ "BTC-USD_dm": [
+  {
+   "baseline": "ARIMA(5,1,0)",
+   "DM_mean": -2.4097,
+   "DM_min": -3.248,
+   "DM_max": -1.3591,
+   "p_median": 0.0164,
+   "n_seeds_p_lt_005": 4
+  },
+  {
+   "baseline": "BiLSTM",
+   "DM_mean": -2.2002,
+   "DM_min": -3.4155,
+   "DM_max": -1.5621,
+   "p_median": 0.036,
+   "n_seeds_p_lt_005": 3
+  },
+  {
+   "baseline": "CNN-LSTM",
+   "DM_mean": -2.2947,
+   "DM_min": -3.0317,
+   "DM_max": -1.379,
+   "p_median": 0.014,
+   "n_seeds_p_lt_005": 3
+  },
+  {
+   "baseline": "GRU",
+   "DM_mean": -1.0604,
+   "DM_min": -2.4038,
+   "DM_max": 0.2826,
+   "p_median": 0.2837,
+   "n_seeds_p_lt_005": 1
+  },
+  {
+   "baseline": "LSTM",
+   "DM_mean": -2.2438,
+   "DM_min": -3.4387,
+   "DM_max": -1.6228,
+   "p_median": 0.0449,
+   "n_seeds_p_lt_005": 3
+  },
+  {
+   "baseline": "Random walk",
+   "DM_mean": -2.6151,
+   "DM_min": -3.3629,
+   "DM_max": -1.6229,
+   "p_median": 0.0078,
+   "n_seeds_p_lt_005": 4
+  }
+ ],
+ "BTC-USD_val_garch": {
+  "RMSE": 714.76825,
+  "MAE": 473.37368,
+  "MAPE": 1.56501,
+  "R2": 0.98917,
+  "DirAcc": 49.74874,
+  "Sharpe": 1.99498,
+  "MSE_std": 0.35423,
+  "MSE_std_zero": 0.35797,
+  "R2_oos_return": 0.01045
+ },
+ "BTC-USD_test_garch": {
+  "RMSE": 2040.11951,
+  "MAE": 1486.51608,
+  "MAPE": 1.80112,
+  "R2": 0.99044,
+  "DirAcc": 51.14613,
+  "Sharpe": 0.77583,
+  "MSE_std": 0.41323,
+  "MSE_std_zero": 0.41328,
+  "R2_oos_return": 0.00013
+ },
+ "BTC-USD_dm_garch": [
+  [
+   -2.354024445761477,
+   0.018848001486013066
+  ],
+  [
+   -3.0534605542579514,
+   0.0023483056251114576
+  ],
+  [
+   -2.567844424920374,
+   0.010440614211665311
+  ],
+  [
+   -2.9792411692673504,
+   0.0029900653609340466
+  ],
+  [
+   -1.210110239539276,
+   0.22664682386061297
+  ]
+ ],
+ "BTC-USD_train_abs_ret_gt15": 5,
+ "BTC-USD_train_maxabs": 0.46473017533977296,
+ "BTC-USD_val_abs_ret_gt15": 0,
+ "BTC-USD_val_maxabs": 0.09812340552916099,
+ "BTC-USD_test_abs_ret_gt15": 0,
+ "BTC-USD_test_maxabs": 0.11461585743295792,
+ "BTC-USD_n": {
+  "train": 1096,
+  "val": 398,
+  "test": 698
+ },
+ "BTC-USD_dates": {
+  "train": [
+   "2020-01-01",
+   "2022-12-31"
+  ],
+  "val": [
+   "2023-01-01",
+   "2024-02-02"
+  ],
+  "test": [
+   "2024-02-03",
+   "2025-12-31"
+  ]
+ },
+ "features": [
+  "logret_1d",
+  "logret_2d",
+  "logret_5d",
+  "logret_10d",
+  "logret_20d",
+  "hl_spread",
+  "oc_return",
+  "log_price_sma10",
+  "log_price_sma20",
+  "log_price_sma50",
+  "log_price_sma200",
+  "log_price_ema10",
+  "log_price_ema20",
+  "log_price_ema50",
+  "rsi14",
+  "macd_rel",
+  "macd_signal_rel",
+  "macd_hist_rel",
+  "bb20_width",
+  "bb20_position",
+  "vol_5d",
+  "vol_10d",
+  "vol_20d",
+  "vol_50d",
+  "gk_vol",
+  "gk_vol_20d",
+  "log_volume_change",
+  "volume_ratio20",
+  "spy_logret",
+  "qqq_logret",
+  "vix_log",
+  "vix_logchange",
+  "dxy_logret",
+  "corr60_btc_spy",
+  "dow_sin",
+  "dow_cos",
+  "month_sin",
+  "month_cos",
+  "quarter_sin",
+  "quarter_cos"
+ ],
+ "ETH-USD_test_mean": {
+  "ARIMA(5,1,0)": {
+   "RMSE": 113.95108,
+   "MAE": 79.9153,
+   "MAPE": 2.60344,
+   "R2": 0.97432,
+   "DirAcc": 49.85673,
+   "Sharpe": -0.84093,
+   "MSE_std": 0.50975,
+   "MSE_std_zero": 0.50609,
+   "clipped": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 113.78603,
+   "MAE": 79.7324,
+   "MAPE": 2.5976,
+   "R2": 0.9744,
+   "DirAcc": 50.48711,
+   "Sharpe": -0.03357,
+   "MSE_std": 0.50675,
+   "MSE_std_zero": 0.50609,
+   "clipped": 0.0
+  },
+  "CNN-LSTM": {
+   "RMSE": 113.80739,
+   "MAE": 79.74349,
+   "MAPE": 2.59868,
+   "R2": 0.97439,
+   "DirAcc": 51.20344,
+   "Sharpe": 0.43775,
+   "MSE_std": 0.5075,
+   "MSE_std_zero": 0.50609,
+   "clipped": 0.0
+  },
+  "GRU": {
+   "RMSE": 114.05123,
+   "MAE": 79.98388,
+   "MAPE": 2.60478,
+   "R2": 0.97428,
+   "DirAcc": 51.46132,
+   "Sharpe": 0.37967,
+   "MSE_std": 0.5085,
+   "MSE_std_zero": 0.50609,
+   "clipped": 0.0
+  },
+  "LSTM": {
+   "RMSE": 113.84975,
+   "MAE": 79.78961,
+   "MAPE": 2.5995,
+   "R2": 0.97437,
+   "DirAcc": 50.60172,
+   "Sharpe": -0.02908,
+   "MSE_std": 0.50708,
+   "MSE_std_zero": 0.50609,
+   "clipped": 0.0
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 115.27558,
+   "MAE": 81.71655,
+   "MAPE": 2.65733,
+   "R2": 0.97372,
+   "DirAcc": 50.11461,
+   "Sharpe": 0.0568,
+   "MSE_std": 0.51695,
+   "MSE_std_zero": 0.50609,
+   "clipped": 0.0
+  },
+  "Random walk": {
+   "RMSE": 113.41568,
+   "MAE": 79.35787,
+   "MAPE": 2.58605,
+   "R2": 0.97456,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": 0.50609,
+   "MSE_std_zero": 0.50609,
+   "clipped": NaN
+  }
+ },
+ "ETH-USD_test_sd": {
+  "ARIMA(5,1,0)": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 0.09881,
+   "MAE": 0.12743,
+   "MAPE": 0.00428,
+   "R2": 4e-05,
+   "DirAcc": 1.85584,
+   "Sharpe": 0.41942,
+   "MSE_std": 0.00058
+  },
+  "CNN-LSTM": {
+   "RMSE": 0.39712,
+   "MAE": 0.42416,
+   "MAPE": 0.01449,
+   "R2": 0.00018,
+   "DirAcc": 1.1217,
+   "Sharpe": 0.3198,
+   "MSE_std": 0.00232
+  },
+  "GRU": {
+   "RMSE": 0.23256,
+   "MAE": 0.22745,
+   "MAPE": 0.00767,
+   "R2": 0.0001,
+   "DirAcc": 0.96851,
+   "Sharpe": 0.4255,
+   "MSE_std": 0.00107
+  },
+  "LSTM": {
+   "RMSE": 0.116,
+   "MAE": 0.16432,
+   "MAPE": 0.0055,
+   "R2": 5e-05,
+   "DirAcc": 1.34167,
+   "Sharpe": 0.3396,
+   "MSE_std": 0.00066
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 1.99809,
+   "MAE": 2.2695,
+   "MAPE": 0.06261,
+   "R2": 0.00092,
+   "DirAcc": 0.80663,
+   "Sharpe": 0.25981,
+   "MSE_std": 0.01325
+  },
+  "Random walk": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  }
+ },
+ "ETH-USD_val_mean": {
+  "ARIMA(5,1,0)": {
+   "RMSE": 47.39333,
+   "MAE": 32.56416,
+   "MAPE": 1.74251,
+   "R2": 0.96812,
+   "DirAcc": 52.51256,
+   "Sharpe": 0.71932,
+   "MSE_std": 0.23212,
+   "MSE_std_zero": 0.23215,
+   "clipped": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 47.67467,
+   "MAE": 33.02225,
+   "MAPE": 1.76897,
+   "R2": 0.96774,
+   "DirAcc": 49.44724,
+   "Sharpe": 0.2107,
+   "MSE_std": 0.2339,
+   "MSE_std_zero": 0.23215,
+   "clipped": 0.0
+  },
+  "CNN-LSTM": {
+   "RMSE": 47.55635,
+   "MAE": 32.99351,
+   "MAPE": 1.76772,
+   "R2": 0.9679,
+   "DirAcc": 50.25126,
+   "Sharpe": 0.66666,
+   "MSE_std": 0.23294,
+   "MSE_std_zero": 0.23215,
+   "clipped": 0.0
+  },
+  "GRU": {
+   "RMSE": 47.66564,
+   "MAE": 33.14639,
+   "MAPE": 1.77542,
+   "R2": 0.96775,
+   "DirAcc": 51.25628,
+   "Sharpe": 0.49076,
+   "MSE_std": 0.23452,
+   "MSE_std_zero": 0.23215,
+   "clipped": 0.0
+  },
+  "LSTM": {
+   "RMSE": 47.71612,
+   "MAE": 33.20269,
+   "MAPE": 1.77833,
+   "R2": 0.96768,
+   "DirAcc": 50.0,
+   "Sharpe": 0.58646,
+   "MSE_std": 0.23371,
+   "MSE_std_zero": 0.23215,
+   "clipped": 0.0
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 47.66539,
+   "MAE": 33.1079,
+   "MAPE": 1.77049,
+   "R2": 0.96775,
+   "DirAcc": 54.17085,
+   "Sharpe": 1.4071,
+   "MSE_std": 0.23422,
+   "MSE_std_zero": 0.23215,
+   "clipped": 0.0
+  },
+  "Random walk": {
+   "RMSE": 47.3841,
+   "MAE": 32.59175,
+   "MAPE": 1.74525,
+   "R2": 0.96813,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": 0.23215,
+   "MSE_std_zero": 0.23215,
+   "clipped": NaN
+  }
+ },
+ "ETH-USD_val_sd": {
+  "ARIMA(5,1,0)": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  },
+  "BiLSTM": {
+   "RMSE": 0.0532,
+   "MAE": 0.20825,
+   "MAPE": 0.01102,
+   "R2": 7e-05,
+   "DirAcc": 1.36929,
+   "Sharpe": 0.84267,
+   "MSE_std": 0.00026
+  },
+  "CNN-LSTM": {
+   "RMSE": 0.13084,
+   "MAE": 0.28486,
+   "MAPE": 0.01607,
+   "R2": 0.00018,
+   "DirAcc": 0.83332,
+   "Sharpe": 0.59563,
+   "MSE_std": 0.00082
+  },
+  "GRU": {
+   "RMSE": 0.36058,
+   "MAE": 0.33298,
+   "MAPE": 0.01604,
+   "R2": 0.00049,
+   "DirAcc": 1.88023,
+   "Sharpe": 0.40687,
+   "MSE_std": 0.00209
+  },
+  "LSTM": {
+   "RMSE": 0.1078,
+   "MAE": 0.18481,
+   "MAPE": 0.00979,
+   "R2": 0.00015,
+   "DirAcc": 0.35533,
+   "Sharpe": 0.44739,
+   "MSE_std": 0.00089
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "RMSE": 0.21955,
+   "MAE": 0.28791,
+   "MAPE": 0.0152,
+   "R2": 0.0003,
+   "DirAcc": 2.82928,
+   "Sharpe": 0.78045,
+   "MSE_std": 0.00276
+  },
+  "Random walk": {
+   "RMSE": NaN,
+   "MAE": NaN,
+   "MAPE": NaN,
+   "R2": NaN,
+   "DirAcc": NaN,
+   "Sharpe": NaN,
+   "MSE_std": NaN
+  }
+ },
+ "ETH-USD_train_mse": {
+  "BiLSTM": {
+   "mean": 0.9919,
+   "std": 0.0014
+  },
+  "CNN-LSTM": {
+   "mean": 0.9933,
+   "std": 0.0055
+  },
+  "GRU": {
+   "mean": 0.9856,
+   "std": 0.0063
+  },
+  "LSTM": {
+   "mean": 0.994,
+   "std": 0.0008
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "mean": 0.9674,
+   "std": 0.0278
+  }
+ },
+ "ETH-USD_timing": {
+  "BiLSTM": {
+   "params": 153729.0,
+   "time_per_epoch_s": 0.1022,
+   "infer_ms_per_sample": 0.0133,
+   "epochs": 21.0,
+   "train_time_s": 2.1457
+  },
+  "CNN-LSTM": {
+   "params": 251905.0,
+   "time_per_epoch_s": 0.1103,
+   "infer_ms_per_sample": 0.0165,
+   "epochs": 21.4,
+   "train_time_s": 2.3625
+  },
+  "GRU": {
+   "params": 164481.0,
+   "time_per_epoch_s": 0.0848,
+   "infer_ms_per_sample": 0.0154,
+   "epochs": 22.0,
+   "train_time_s": 1.8656
+  },
+  "LSTM": {
+   "params": 219265.0,
+   "time_per_epoch_s": 0.0964,
+   "infer_ms_per_sample": 0.022,
+   "epochs": 21.0,
+   "train_time_s": 2.0239
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "params": 209665.0,
+   "time_per_epoch_s": 0.2257,
+   "infer_ms_per_sample": 0.0224,
+   "epochs": 24.4,
+   "train_time_s": 5.5136
+  }
+ },
+ "ETH-USD_clipped_total": {
+  "BiLSTM": 0.0,
+  "CNN-LSTM": 0.0,
+  "GRU": 0.0,
+  "LSTM": 0.0,
+  "Proposed (GRU+Transformer, parallel)": 0.0
+ },
+ "ETH-USD_dm": [
+  {
+   "baseline": "ARIMA(5,1,0)",
+   "DM_mean": -0.9472,
+   "DM_min": -2.7768,
+   "DM_max": -0.1215,
+   "p_median": 0.6875,
+   "n_seeds_p_lt_005": 1
+  },
+  {
+   "baseline": "BiLSTM",
+   "DM_mean": -1.1735,
+   "DM_min": -2.8626,
+   "DM_max": -0.4737,
+   "p_median": 0.3996,
+   "n_seeds_p_lt_005": 1
+  },
+  {
+   "baseline": "CNN-LSTM",
+   "DM_mean": -1.1735,
+   "DM_min": -3.0843,
+   "DM_max": 0.2303,
+   "p_median": 0.2077,
+   "n_seeds_p_lt_005": 1
+  },
+  {
+   "baseline": "GRU",
+   "DM_mean": -0.8513,
+   "DM_min": -2.7632,
+   "DM_max": 0.2037,
+   "p_median": 0.4741,
+   "n_seeds_p_lt_005": 1
+  },
+  {
+   "baseline": "LSTM",
+   "DM_mean": -1.0636,
+   "DM_min": -2.6722,
+   "DM_max": -0.0574,
+   "p_median": 0.3353,
+   "n_seeds_p_lt_005": 1
+  },
+  {
+   "baseline": "Random walk",
+   "DM_mean": -1.9013,
+   "DM_min": -3.2387,
+   "DM_max": -1.3324,
+   "p_median": 0.1133,
+   "n_seeds_p_lt_005": 1
+  }
+ ],
+ "ETH-USD_val_garch": {
+  "RMSE": 47.49635,
+  "MAE": 33.09615,
+  "MAPE": 1.77437,
+  "R2": 0.96798,
+  "DirAcc": 50.50251,
+  "Sharpe": 1.27057,
+  "MSE_std": 0.23197,
+  "MSE_std_zero": 0.23215,
+  "R2_oos_return": 0.00075
+ },
+ "ETH-USD_test_garch": {
+  "RMSE": 113.96518,
+  "MAE": 79.85931,
+  "MAPE": 2.60544,
+  "R2": 0.97432,
+  "DirAcc": 51.43266,
+  "Sharpe": 0.18724,
+  "MSE_std": 0.50897,
+  "MSE_std_zero": 0.50609,
+  "R2_oos_return": -0.00569
+ },
+ "ETH-USD_dm_garch": [
+  [
+   -0.17310054737965921,
+   0.8626226499505643
+  ],
+  [
+   -0.2626197935874865,
+   0.792921245851669
+  ],
+  [
+   -0.3300381611503354,
+   0.7414702966798474
+  ],
+  [
+   -2.5217641787870386,
+   0.011898552933148343
+  ],
+  [
+   -1.105977283302205,
+   0.26911793859356337
+  ]
+ ],
+ "ETH-USD_train_abs_ret_gt15": 17,
+ "ETH-USD_train_maxabs": 0.550731743822011,
+ "ETH-USD_val_abs_ret_gt15": 0,
+ "ETH-USD_val_maxabs": 0.11546245314063243,
+ "ETH-USD_test_abs_ret_gt15": 3,
+ "ETH-USD_test_maxabs": 0.19720006321216074,
+ "ETH-USD_n": {
+  "train": 1096,
+  "val": 398,
+  "test": 698
+ },
+ "ETH-USD_dates": {
+  "train": [
+   "2020-01-01",
+   "2022-12-31"
+  ],
+  "val": [
+   "2023-01-01",
+   "2024-02-02"
+  ],
+  "test": [
+   "2024-02-03",
+   "2025-12-31"
+  ]
+ },
+ "best_epoch": {
+  "n": 115,
+  "le2": 76,
+  "le4": 106,
+  "median": 2.0,
+  "max": 12
+ },
+ "hist_btc_seed0": [
+  [
+   1.0,
+   1.252,
+   0.366
+  ],
+  [
+   2.0,
+   1.018,
+   0.359
+  ],
+  [
+   3.0,
+   0.997,
+   0.36
+  ],
+  [
+   4.0,
+   0.99,
+   0.415
+  ],
+  [
+   5.0,
+   0.971,
+   0.427
+  ],
+  [
+   6.0,
+   1.011,
+   0.643
+  ],
+  [
+   22.0,
+   0.579,
+   0.943
+  ]
+ ],
+ "ablation": {
+  "CNN+GRU": {
+   "MAPE": 1.6169,
+   "RMSE": 724.2919,
+   "MSE_std": 0.3688,
+   "DirAcc": 52.1106,
+   "params": 160449.0,
+   "time_per_epoch_s": 0.1389,
+   "MAPE_sd": 0.0456,
+   "RMSE_sd": 4.7759,
+   "MSE_std_sd": 0.0059
+  },
+  "CNN+GRU+Transformer": {
+   "MAPE": 1.5942,
+   "RMSE": 727.1787,
+   "MSE_std": 0.3685,
+   "DirAcc": 50.402,
+   "params": 238209.0,
+   "time_per_epoch_s": 0.2505,
+   "MAPE_sd": 0.0458,
+   "RMSE_sd": 13.5349,
+   "MSE_std_sd": 0.0097
+  },
+  "CNN+Transformer": {
+   "MAPE": 1.5629,
+   "RMSE": 717.2274,
+   "MSE_std": 0.3586,
+   "DirAcc": 51.206,
+   "params": 106625.0,
+   "time_per_epoch_s": 0.2028,
+   "MAPE_sd": 0.004,
+   "RMSE_sd": 2.8424,
+   "MSE_std_sd": 0.004
+  },
+  "GRU branch only": {
+   "MAPE": 1.6609,
+   "RMSE": 737.4711,
+   "MSE_std": 0.3867,
+   "DirAcc": 52.8141,
+   "params": 131905.0,
+   "time_per_epoch_s": 0.1201,
+   "MAPE_sd": 0.0658,
+   "RMSE_sd": 13.0887,
+   "MSE_std_sd": 0.0159
+  },
+  "GRU->Transformer (sequential)": {
+   "MAPE": 1.5671,
+   "RMSE": 716.2154,
+   "MSE_std": 0.3547,
+   "DirAcc": 50.1005,
+   "params": 198913.0,
+   "time_per_epoch_s": 0.2322,
+   "MAPE_sd": 0.0101,
+   "RMSE_sd": 1.1722,
+   "MSE_std_sd": 0.001
+  },
+  "Proposed (GRU+Transformer, parallel)": {
+   "MAPE": 1.596,
+   "RMSE": 720.8453,
+   "MSE_std": 0.3639,
+   "DirAcc": 49.8492,
+   "params": 209665.0,
+   "time_per_epoch_s": 0.2402,
+   "MAPE_sd": 0.0324,
+   "RMSE_sd": 7.4616,
+   "MSE_std_sd": 0.0113
+  },
+  "Proposed (GRU+Transformer, parallel), no macro features": {
+   "MAPE": 1.5987,
+   "RMSE": 721.9463,
+   "MSE_std": 0.365,
+   "DirAcc": 50.4523,
+   "params": 206977.0,
+   "time_per_epoch_s": 0.2251,
+   "MAPE_sd": 0.0243,
+   "RMSE_sd": 6.2378,
+   "MSE_std_sd": 0.0073
+  },
+  "Transformer branch only": {
+   "MAPE": 1.5809,
+   "RMSE": 718.162,
+   "MSE_std": 0.3554,
+   "DirAcc": 48.6935,
+   "params": 78081.0,
+   "time_per_epoch_s": 0.1786,
+   "MAPE_sd": 0.0236,
+   "RMSE_sd": 3.0182,
+   "MSE_std_sd": 0.0008
+  }
+ },
+ "seqlen": "       MAPE              RMSE         MSE_std        \n       mean     std      mean     std    mean     std\nL                                                    \n20   1.6043  0.0509  722.0906  9.0395  0.3623  0.0052\n40   1.5935  0.0584  722.2254  6.3205  0.3631  0.0026\n60   1.5960  0.0324  720.8453  7.4616  0.3639  0.0113\n90   1.5726  0.0209  720.5695  4.2073  0.3606  0.0023\n120  1.6356  0.0621  726.4290  7.1111  0.3691  0.0059",
+ "reconstruction": "                                       RMSE                   MAE               MAPE             R2       \n                                       mean        std       mean        std    mean     std   mean    std\nreconstruction                                                                                            \nOpen-loop from 2024-02-03 origin  55039.719  28218.132  44243.806  20079.249  49.029  21.530 -7.423  7.649\nWalk-forward (one step ahead)      2072.924     16.736   1512.204     17.240   1.830   0.021  0.990  0.000",
+ "quarterly": "  Unnamed: 0  MAPE_mean  MAPE_sd  N_days\n0     2024Q1      2.486    0.080      58\n1     2024Q2      1.907    0.048      91\n2     2024Q3      2.111    0.010      92\n3     2024Q4      1.914    0.031      92\n4     2025Q1      1.968    0.030      90\n5     2025Q2      1.502    0.034      91\n6     2025Q3      1.206    0.017      92\n7     2025Q4      1.787    0.054      92",
+ "nf_screen": "      asset    feature_set        model      RMSE       MAE    MAPE      R2   DirAcc  Sharpe  MSE_std  MSE_std_zero  R2_oos_return   gate  rw_MAPE  pred_sd\n0   BTC-USD              -  Random walk  716.9981  469.1884  1.5488  0.9891      NaN     NaN   0.3580        0.3580         0.0000    NaN      NaN      NaN\n1   BTC-USD           base        Ridge  715.9086  469.4419  1.5505  0.9891  49.4975  1.9942   0.3567        0.3580         0.0037  False   1.5488   0.0002\n2   BTC-USD           base     Boosting  723.1221  479.9071  1.5888  0.9889  52.5126  0.9528   0.3690        0.3580        -0.0308  False   1.5488   0.0037\n3   BTC-USD        base+fg        Ridge  715.9252  469.5047  1.5508  0.9891  49.7487  2.0600   0.3567        0.3580         0.0035  False   1.5488   0.0002\n4   BTC-USD        base+fg     Boosting  722.4476  478.9697  1.5854  0.9889  50.5025  0.4474   0.3692        0.3580        -0.0314  False   1.5488   0.0035\n5   BTC-USD     base+cross        Ridge  715.7277  469.3422  1.5503  0.9891  49.4975  1.9942   0.3565        0.3580         0.0041  False   1.5488   0.0002\n6   BTC-USD     base+cross     Boosting  720.6108  478.1423  1.5822  0.9890  53.0151  1.3891   0.3654        0.3580        -0.0208  False   1.5488   0.0034\n7   BTC-USD  base+fg+cross        Ridge  715.7411  469.4051  1.5506  0.9891  49.7487  2.0600   0.3566        0.3580         0.0039  False   1.5488   0.0002\n8   BTC-USD  base+fg+cross     Boosting  723.6676  480.9147  1.5911  0.9889  52.5126  1.8753   0.3698        0.3580        -0.0330  False   1.5488   0.0035\n9   ETH-USD              -  Random walk   47.3841   32.5917  1.7452  0.9681      NaN     NaN   0.2321        0.2321         0.0000    NaN      NaN      NaN\n10  ETH-USD           base        Ridge   47.3758   32.7874  1.7568  0.9681  50.5025  1.2706   0.2312        0.2321         0.0039  False   1.7452   0.0002\n11  ETH-USD           base     Boosting   49.0285   34.9029  1.8702  0.9659  50.5025  0.5712   0.2464        0.2321        -0.0614  False   1.7452   0.0052\n12  ETH-USD        base+fg        Ridge   47.3795   32.7961  1.7573  0.9681  50.5025  1.2706   0.2313        0.2321         0.0037  False   1.7452   0.0002\n13  ETH-USD        base+fg     Boosting   48.9547   34.7485  1.8616  0.9660  49.2462  0.4418   0.2450        0.2321        -0.0552  False   1.7452   0.0055\n14  ETH-USD     base+cross        Ridge   47.3689   32.7817  1.7565  0.9682  50.5025  1.2706   0.2312        0.2321         0.0042  False   1.7452   0.0002\n15  ETH-USD     base+cross     Boosting   48.7058   34.3745  1.8392  0.9663  50.5025 -0.1047   0.2438        0.2321        -0.0501  False   1.7452   0.0054\n16  ETH-USD  base+fg+cross        Ridge   47.3725   32.7902  1.7570  0.9681  50.5025  1.2706   0.2312        0.2321         0.0040  False   1.7452   0.0002\n17  ETH-USD  base+fg+cross     Boosting   48.7271   34.4063  1.8432  0.9663  48.7437 -0.0864   0.2447        0.2321        -0.0540  False   1.7452   0.0053"
+}
